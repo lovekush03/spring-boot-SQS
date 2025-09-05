@@ -1,0 +1,15 @@
+spring:
+  cloud:
+    aws:
+      region:
+        static: ap-south-1
+        auto: false
+      stack:
+        auto: false
+      credentials:
+        access-key: ${SQS_USER_ACCESS_KEY}
+        secret-key: ${SQS_USER_SECRET_KEY}
+      end-point:
+        uri: https://sqs.ap-south-1.amazonaws.com/464994449039/SQS-Queue-Springboot
+server:
+  port: 8083
